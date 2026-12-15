@@ -1,0 +1,6 @@
+# Isolated ViNote transcription runtime. The upstream source is pinned separately.
+yt-dlp==2026.8.19
+faster-whisper==1.2.1
+openai==2.6.1
+python-dotenv==1.0.1
+requests==2.32.5

@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="zh-CN">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>组件与许可 · 数媒自习室</title
+  ><style>
+    body {
+      max-width: 880px;
+      margin: 48px auto;
+      padding: 0 24px;
+      background: #f7f6f2;
+      color: #343833;
+      font: 16px/1.75 system-ui;
+    }
+    h1 {
+      font-size: 30px;
+    }
+    a {
+      color: #4d6954;
+    }
+    pre {
+      white-space: pre-wrap;
+      overflow-wrap: anywhere;
+      background: white;
+      padding: 24px;
+      border: 1px solid #e4e3de;
+      border-radius: 12px;
+      font:
+        13px/1.7 ui-monospace,
+        monospace;
+    }
+    .note {
+      background: #e8eee5;
+      padding: 20px;
+      border-radius: 12px;
+    }</style
+  ><a href="/knowledge">← 返回自习室</a>
+  <h1>组件与许可</h1>
+  <p class="note">
+    本服务使用 <strong>MinerU 官网云端 API</strong> 解析 PDF 与扫描件，保留原
+    PDF 页码。 用户在知识库配置自己的 Token，并确认后发送文件。不运行本地
+    MinerU，也不自动回退。 本页无需登录即可访问。
+  </p>
+  <h2>当前文档处理服务</h2>
+  <p>
+    云端 API 的使用、额度和数据处理以官网当前约定及用户账户为准。
+    <a href="https://mineru.net/apiManage/docs" target="_blank" rel="noreferrer"
+      >MinerU 官网 API 文档</a
+    >。 下列历史本地软件许可不是云服务条款的替代。
+  </p>
+  <p>
+    pdf-lib 仅用于读取 PDF 结构和自动拆分，不执行 OCR。TXT、Markdown 和 DOCX
+    只导入已有文字。 学习问答由用户另行配置的 AI
+    提供，发起问答时发送检索命中的资料片段。
+  </p>
+  <h2>教材辅导规范 · 改编自 mattpocock/skills 的 teach</h2>
+  <p>
+    项目后端加载改编的教学指令（textbook-teach），不是在网站中运行 Codex
+    技能。 原始 teach
+    允许使用学习资源；本项目增加了教材证据约束、作答推进和进度持久化。 上游采用
+    MIT License，Copyright (c) 2026 Matt Pocock。
+  </p>
+  <p>
+    <a
+      href="https://github.com/mattpocock/skills/blob/24fe0ef7737efae15c87225755e9f6f5965e4888/skills/productivity/teach/SKILL.md"
+      target="_blank"
+      rel="noreferrer"
+      >查看固定版本的上游 teach</a
+    >
+    · <a href="/licenses/mattpocock-teach-MIT.txt">完整 MIT 许可原文</a>
+  </p>
+  <h2>pdf-lib 1.17.1 · MIT License</h2>
+  <pre>
+MIT License
+
+Copyright (c) 2019 Andrew Dillon
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the &quot;Software&quot;), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+</pre
+  >
+  <p><a href="/licenses/pdf-lib-1.17.1-LICENSE.md">下载 pdf-lib 许可原文</a></p>
+  <h2>历史保留：MinerU 4.0.10 原始许可</h2>
+  <p>
+    历史本地解析组件已退出当前运行链路，安装材料、原件与旧检查点仍保留。
+    原始许可为 Apache License 2.0
+    加附加条款，模型权重另有各自许可。以下原文保持不变。
+  </p>
+
+  <pre>
+## MinerU Open Source License
+
+MinerU is licensed under Apache License 2.0 and is subject to the additional terms below. Except to the extent expressly modified or supplemented by these additional terms, your other rights and obligations are governed by Apache License 2.0.
+
+**1. Commercial License and Thresholds**
+
+MinerU may be used for commercial purposes without a separate commercial license. However, if you and your Affiliates, on a consolidated basis, meet either of the following thresholds, you must obtain a separate commercial license from [MinerU Team] before continuing such use:
+
+a. monthly active users (MAU) exceed 100 million; or  
+b. total monthly revenue exceeds USD 20 million.
+
+**2. Online Service Attribution Obligation**
+
+If you provide online services to third parties based on MinerU, you must clearly and prominently indicate, in the relevant product or service interface or in publicly available documentation, that MinerU is used.
+
+**3. Termination**
+
+Where a separate commercial license is required under Section 1 but is not obtained before continuing such use, or where the attribution obligation under Section 2 is not complied with, this License and all rights granted under this License will terminate automatically, and no further notice from the Licensor is required.
+
+**4. Definitions**
+
+In these additional terms, “Affiliates” means any legal entity that directly or indirectly controls, is controlled by, or is under common control with you.
+“Control” means the power to direct the management and operating decisions of an entity, whether through equity ownership, voting rights, contractual arrangements, or otherwise.
+
+The full text of Apache License 2.0 is available at https://www.apache.org/licenses/LICENSE-2.0 .
+
+© 2026 [MinerU Team]
+
+---
+
+## MinerU 开源许可协议
+
+MinerU 依据 Apache License 2.0 进行许可，并受以下附加条款约束。除本附加条款明确修改或补充之处外，您的其他权利与义务均适用 Apache License 2.0 的规定。
+
+**1. 商业许可与门槛**
+
+MinerU 可在无需另行取得商业许可的情况下用于商业用途。但是，如果您及您的关联方按合并口径计算，满足以下任一条件，则应当在继续该等使用前，从 [MinerU Team] 处取得单独的商业许可：
+
+a. 月活跃用户数（MAU）超过 1 亿；或  
+b. 月总收入超过 2000 万美元。
+
+**2. 在线服务标识义务**
+
+如果您基于 MinerU 向第三方提供在线服务，您必须在相关产品或服务的操作界面，或对外公开文档的显著位置，清晰明确地标明其使用了 MinerU。
+
+**3. 协议终止**
+
+凡属于依据第 1 条应当取得单独商业许可而未在继续使用前取得的情形，或者未履行第 2 条所述标识义务的，本许可及本许可项下授予您的全部权利将自动终止，且许可方无须另行通知。
+
+**4. 定义**
+
+在本附加条款中，“关联方”是指直接或间接控制您、受您控制，或与您处于共同控制之下的任何法律实体。
+“控制”是指通过股权、表决权、合同安排或其他方式，直接或间接决定某一实体管理和经营事项的能力。
+
+Apache License 2.0 全文见：https://www.apache.org/licenses/LICENSE-2.0 。
+
+© 2026 [MinerU Team]
+</pre
+  >
+  <p><a href="/licenses/MinerU-4.0.10-LICENSE.md">下载保留的许可原文</a></p>
+  <h2>原文阅读、公式与 Markdown（文档版本 2）</h2>
+  <p>
+    PDF.js 6.4.299 仅在本机浏览器呈现原始 PDF，不用于 OCR；PDF OCR
+    仍只走经用户确认的 MinerU 云端。公式由 KaTeX 本地排版，字体、PDF
+    worker、CMaps 与 WASM 均由本站提供，不依赖外部 CDN。
+  </p>
+  <ul>
+    <li>
+      <a href="/licenses/pdfjs-dist-6.4.299/LICENSE"
+        >PDF.js 6.4.299 包内 Apache-2.0 许可</a
+      >
+    </li>
+    <li>
+      <a href="/licenses/pdfjs-dist-6.4.299/cmaps-LICENSE"
+        >PDF.js 随包资源原始声明：cmaps/LICENSE</a
+      >
+    </li>
+    <li>
+      <a href="/licenses/pdfjs-dist-6.4.299/iccs-LICENSE"
+        >PDF.js 随包资源原始声明：iccs/LICENSE</a
+      >
+    </li>
+    <li>
+      <a href="/licenses/pdfjs-dist-6.4.299/standard_fonts-LICENSE_FOXIT"
+        >PDF.js 随包资源原始声明：standard_fonts/LICENSE_FOXIT</a
+      >
+    </li>
+    <li>
+      <a href="/licenses/pdfjs-dist-6.4.299/standard_fonts-LICENSE_LIBERATION"
+        >PDF.js 随包资源原始声明：standard_fonts/LICENSE_LIBERATION</a
+      >
+    </li>
+    <li>
+      <a href="/licenses/pdfjs-dist-6.4.299/wasm-LICENSE_JBIG2"
+        >PDF.js 随包资源原始声明：wasm/LICENSE_JBIG2</a
+      >
+    </li>
+    <li>
+      <a href="/licenses/pdfjs-dist-6.4.299/wasm-LICENSE_OPENJPEG"
+        >PDF.js 随包资源原始声明：wasm/LICENSE_OPENJPEG</a
+      >
+    </li>
+    <li>
+      <a href="/licenses/pdfjs-dist-6.4.299/wasm-LICENSE_PDFJS_JBIG2"
+        >PDF.js 随包资源原始声明：wasm/LICENSE_PDFJS_JBIG2</a
+      >
+    </li>
+    <li>
+      <a href="/licenses/pdfjs-dist-6.4.299/wasm-LICENSE_PDFJS_OPENJPEG"
+        >PDF.js 随包资源原始声明：wasm/LICENSE_PDFJS_OPENJPEG</a
+      >
+    </li>
+    <li>
+      <a href="/licenses/pdfjs-dist-6.4.299/wasm-LICENSE_PDFJS_QCMS"
+        >PDF.js 随包资源原始声明：wasm/LICENSE_PDFJS_QCMS</a
+      >
+    </li>
+    <li>
+      <a href="/licenses/pdfjs-dist-6.4.299/wasm-LICENSE_QCMS"
+        >PDF.js 随包资源原始声明：wasm/LICENSE_QCMS</a
+      >
+    </li>
+    <li>
+      <a href="/licenses/katex-0.19.0-LICENSE.txt"
+        >KaTeX 0.19.0 包内 MIT 许可</a
+      >
+    </li>
+    <li>
+      <a href="/licenses/remark-gfm-4.0.1-LICENSE.txt"
+        >remark-gfm 4.0.1 包内 MIT 许可</a
+      >
+    </li>
+  </ul>
+  <p>
+    remark-math 6.0.0 与 rehype-katex 7.0.1 的包元数据声明为
+    MIT；本机安装包未附独立许可文件，本页不伪造许可原文。完整传递依赖及既有向量模型许可审计尚未完成。
+  </p>
+  <h2>视频转录 · ViNote</h2>
+  <p>
+    视频笔记使用 zrt-ai-lab/ViNote 的媒体接入、字幕提取与本机 faster-whisper
+    ASR。 固定提交 e8e46a144caa718eb85bf053619892fc261fc1f9，不运行上游独立 Web
+    服务。 上游采用 MIT License，Copyright (c) 2025 RUITAO.ZHAI。
+  </p>
+  <p>
+    <a
+      href="https://github.com/zrt-ai-lab/ViNote/tree/e8e46a144caa718eb85bf053619892fc261fc1f9"
+      target="_blank"
+      rel="noreferrer"
+      >ViNote 固定版本</a
+    >
+    · <a href="/licenses/ViNote-MIT-LICENSE.txt">ViNote MIT 许可全文</a>。 AI
+    笔记与重点分析由用户配置的 AI
+    服务提供，确认后发送转录文字；本地原视频不发给笔记模型。 FFmpeg、ASR
+    模型及传递依赖另有各自许可，不由 ViNote MIT 许可替代。
+  </p>
+  <h2>网页与服务基础组件</h2>
+  <p>
+    React、Vite、Express、Lucide、pdf-lib、yauzl、saxes 等依赖的版本以项目
+    package-lock.json 为准；历史 Python 环境版本以
+    services/document-worker/requirements.lock.txt
+    为准。来源记录、已保留的许可原文和未覆盖范围见项目
+    docs/THIRD-PARTY-NOTICES.md。
+  </p>
+</html>

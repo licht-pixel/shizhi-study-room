@@ -1,0 +1,24 @@
+/* Study room components consume complete CSS values, not HSL channel lists.
+   The previous Base44 reference and distribution boundary are in docs/SOURCES.md. */
+:root {
+  --font-body: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif;
+  --primary: #466340;
+  --muted: #6b645c;
+  --surface: #fbfcfb;
+  --line: #d8d1c8;
+  --border: var(--line);
+  --radius-card: 1rem;
+
+  /* Use the same warm ink for the card edge, raised controls and recessed tracks. */
+  --study-ink: 48 46 42;
+  --shadow-out:
+    0 1px 2px rgb(var(--study-ink) / 8%),
+    0 8px 24px rgb(var(--study-ink) / 10%),
+    inset 0 1px 0 rgb(255 255 255 / 55%);
+  --shadow-out-sm:
+    0 2px 6px rgb(var(--study-ink) / 12%),
+    inset 0 1px 0 rgb(255 255 255 / 65%);
+  --shadow-in-sm:
+    inset 0 2px 4px rgb(var(--study-ink) / 14%),
+    inset 0 -1px 0 rgb(255 255 255 / 50%);
+}

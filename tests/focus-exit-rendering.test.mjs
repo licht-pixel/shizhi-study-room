@@ -1,0 +1,24 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { createServer } from "vite";
+import react from "@vitejs/plugin-react";
+import React from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+test("出门条桌面展示如实区分模板与模型，允许稍后/跳过/自报帮助并恢复固定链接", async t => {
+  const vite = await createServer({ configFile: false, plugins: [react()], server: { middlewareMode: true, hmr: false, watch: null }, optimizeDeps: { noDiscovery: true, include: [], entries: [] }, appType: "custom" });
+  t.after(() => vite.close());
+  const ui = await vite.ssrLoadModule("/src/components/focus-exit.jsx"), draftUI = await vite.ssrLoadModule("/src/components/teach-back.jsx");
+  const render = (C, props) => renderToStaticMarkup(React.createElement(C, props));
+  const ticket = { topic: "RAM", focus: { seconds: 60 }, status: "pending", source_status: "current", source: { basis: "self_report", references: [] }, prompts: { origin: "template", items: [{ question: "回忆一个条件？", origin: "template", reference_indices: [] }] } };
+  let html = render(ui.FocusExitSummary, { ticket }); assert.match(html, /非 AI 生成、无教材依据/); assert.match(html, /计时已结束/); assert.match(html, /不等于掌握/);
+  ticket.prompts = { origin: "model_generated", items: [{ question: "自拟问题？", origin: "model", reference_indices: [] }] };
+  html = render(ui.FocusExitSummary, { ticket }); assert.match(html, /AI 自拟回忆提示/); assert.match(html, /无直接教材依据/);
+  const form = render(ui.FocusExitForm, { draft: { answer: "保留草稿", reflection: "明天核对", confidence: "unknown", assistance: "unknown" }, busy: false, change() {}, onAction() {} });
+  for (const label of ["保留草稿", "信心", "含站外", "稍后回来", "本次跳过", "不判分"]) assert.ok(form.includes(label), label);
+  const storage = new Map(); globalThis.sessionStorage = { getItem: key => storage.get(key), setItem: (key, val) => storage.set(key, val) }; t.after(() => { delete globalThis.sessionStorage; });
+  for (let i = 0; i < 25; i++) assert.equal(draftUI.saveReflectionDraft("user-a", String(i), { answer: "草稿" }), true);
+  assert.equal(Object.keys(JSON.parse(storage.get("user-a"))).length, 20); assert.equal(draftUI.readReflectionDraft("user-b", "1"), null);
+  const page = readFileSync(new URL("../src/pages/Focus.jsx", import.meta.url), "utf8");
+  assert.match(page, /get\("ticket"\)/); assert.match(page, /focus_id: active.id/); assert.match(page, /FocusExitPanel key=\{ticketId\}/); assert.match(page, /回忆出门条/);
+});

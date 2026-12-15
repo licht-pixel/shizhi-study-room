@@ -1,0 +1,46 @@
+{
+  "name": "shumei-study-room",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.19.0 <25"
+  },
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:web": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "start": "node --env-file-if-exists=.env server/index.mjs",
+    "test": "node --test --test-concurrency=1 tests/*.test.mjs",
+    "check": "node scripts/check.mjs",
+    "backup": "node --env-file-if-exists=.env scripts/backup.mjs",
+    "setup": "node --env-file-if-exists=.env scripts/setup.mjs",
+    "test:parser": "node --test --test-concurrency=1 tests/mineru-cloud.test.mjs tests/mineru-settings.test.mjs",
+    "verify:frontend": "node scripts/test-frontend-isolation.mjs",
+    "verify:runtime": "node --env-file-if-exists=.env scripts/verify-runtime-state.mjs"
+  },
+  "dependencies": {
+    "@huggingface/transformers": "4.3.0",
+    "express": "5.2.1",
+    "ipaddr.js": "1.9.1",
+    "katex": "0.19.0",
+    "lucide-react": "0.475.0",
+    "pdf-lib": "1.17.1",
+    "pdfjs-dist": "6.4.299",
+    "pg": "8.23.1",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "react-markdown": "9.1.0",
+    "rehype-katex": "7.0.1",
+    "remark-gfm": "4.0.1",
+    "remark-math": "6.0.0",
+    "saxes": "6.0.0",
+    "yauzl": "3.4.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "4.7.0",
+    "fflate": "0.8.3",
+    "prettier": "3.6.2",
+    "vite": "6.4.3"
+  }
+}

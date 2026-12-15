@@ -1,0 +1,14 @@
+.focus-exit-panel { margin: 24px 0; }
+.focus-exit-summary { display: grid; gap: 12px; }
+.focus-exit-summary ol { margin: 0; padding-left: 24px; }
+.focus-exit-summary li { padding: 12px 8px; }
+.focus-exit-summary p, .focus-exit-summary blockquote { line-height: 1.8; white-space: pre-wrap; overflow-wrap: anywhere; }
+.focus-exit-form { display: grid; gap: 18px; margin-top: 24px; }
+.focus-exit-form label { display: grid; gap: 8px; }
+.focus-exit-form textarea, .focus-exit-form select { width: 100%; padding: 12px; border: 1px solid #ccd7ce; border-radius: 8px; font: inherit; background: #fff; }
+.focus-exit-fields { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.focus-exit-generator { padding: 18px; border: 1px solid #dde4db; border-radius: 12px; margin: 20px 0; }
+.focus-exit-generator summary { cursor: pointer; margin-bottom: 12px; }
+.focus-exit-saved { background: #f2f6ef; padding: 20px; border-radius: 12px; }
+.focus-exit-history { display: grid; gap: 14px; margin: 20px 0; }
+.focus-exit-history a { display: block; color: inherit; padding: 12px; border: 1px solid #dde4db; border-radius: 8px; }

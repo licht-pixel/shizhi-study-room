@@ -1,0 +1,19 @@
+{
+  "repository": "https://github.com/mattpocock/skills",
+  "commit": "24fe0ef7737efae15c87225755e9f6f5965e4888",
+  "retrieved_at": "2026-10-05T02:44:29.711Z",
+  "files": [
+    {
+      "path": "skills/productivity/teach/SKILL.md",
+      "url": "https://github.com/mattpocock/skills/blob/24fe0ef7737efae15c87225755e9f6f5965e4888/skills/productivity/teach/SKILL.md",
+      "sha256": "a32df9dcdfc0c4fdc1c98e1ed3940c5f56b84c1aa90ff60346f32b8b53915b43"
+    },
+    {
+      "path": "LICENSE",
+      "url": "https://github.com/mattpocock/skills/blob/24fe0ef7737efae15c87225755e9f6f5965e4888/LICENSE",
+      "sha256": "0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5"
+    }
+  ],
+  "adapted_version": "1.1.0",
+  "adaptation": "App-side instructional adaptation; no hosted skills API or upstream executable runtime."
+}

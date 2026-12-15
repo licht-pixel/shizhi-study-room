@@ -1,0 +1,16 @@
+.teach-back-layout { display: grid; grid-template-columns: minmax(540px, 1fr) 280px; gap: 24px; align-items: start; }
+.teach-back-layout > section { min-width: 0; display: grid; gap: 20px; }
+.reflection-source { display: grid; gap: 14px; border: 1px solid var(--line, #dce5df); border-radius: 12px; padding: 18px; }
+.reflection-source label, .teach-back-composer label { display: grid; gap: 8px; font-weight: 600; }
+.reflection-source select, .reflection-source input, .teach-back-composer textarea { width: 100%; padding: 12px; border: 1px solid #ccd7ce; border-radius: 8px; font: inherit; background: #fff; }
+.reflection-actions { display: flex; gap: 10px; flex-wrap: wrap; margin-top: 16px; }
+.teach-back-history { position: sticky; top: 20px; display: grid; gap: 14px; }
+.teach-back-history a { display: grid; gap: 5px; padding: 12px; border-radius: 9px; color: inherit; background: #f3f7f2; text-decoration: none; overflow-wrap: anywhere; }
+.teach-back-history a[aria-current] { outline: 2px solid #648266; }
+.teach-back-turn, .teach-back-rubric { border-top: 1px solid #dce5df; margin: 24px 0; padding-top: 16px; }
+.teach-back-transcript p, .teach-back-transcript blockquote, .reflection-references blockquote { white-space: pre-wrap; overflow-wrap: anywhere; line-height: 1.8; }
+.teach-back-question { background: #eef5eb; padding: 16px; border-radius: 10px; font-weight: 600; }
+.teach-back-explanation { padding: 16px; background: #fcf5e6; border-radius: 10px; }
+.reflection-references { padding: 16px; background: #f5f6f3; border-radius: 10px; }
+.reflection-references article { margin-top: 16px; }
+.reflection-references small { display: block; margin-top: 6px; }

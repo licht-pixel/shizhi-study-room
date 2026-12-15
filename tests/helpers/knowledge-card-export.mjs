@@ -1,0 +1,21 @@
+export const sampleCard = {
+  concept_id: "voltage",
+  title: "电压、符号与单位",
+  created_at: "2026-10-06T08:00:00Z",
+  definition: "电压用 $U$ 表示，单位是伏特 $V$。[3]",
+  plain_explanation: "把 U 看成这个物理量的名字，V 是量出它时使用的单位。[3]",
+  key_points: ["先区分符号 $U$ 与单位 $V$。[3]", "使用 $U=IR$ 前先核对单位。[3]"],
+  example: "自拟练习：先读出 $U=6\\,V$，再核对单位，因此它表示六伏电压。[3]",
+  problem_connection: "从本题给出的条件中认出电压和它的单位。[3]",
+  common_mistake: "不要把 U 与 V 当作同一种符号。",
+  quick_check: "U 与 V 分别表示什么？",
+  sources: [{
+    index: 3, doc_id: "synthetic-book", edition_id: "edition-fixture-1", evidence_id: "fixture-evidence-3",
+    title: "合成电路教材", page: 7,
+    content: "电压 U 的单位是伏特 V。欧姆定律 U=IR。此段仅作合成测试材料。",
+    citation_url: "https://private.invalid/SECRET_LINK", access_token: "SECRET_SOURCE_TOKEN",
+  }],
+  reviewed_solution: "SECRET_REVIEWED_SOLUTION",
+  token: "SECRET_TOKEN",
+  mastery: "not_assessed",
+};

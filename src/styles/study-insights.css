@@ -1,0 +1,106 @@
+/* Desktop evidence and revision workspace; shares the study-room palette. */
+.si-activity-counts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin: 20px 0; }
+.si-activity-counts > div { display: grid; gap: 8px; padding: 16px; background: #f2f5ed; border: 1px solid #dbe3d1; border-radius: 12px; }
+.si-activity-counts strong { font-size: 26px; }
+.si-activity-counts small { color: #626657; }
+.si-activity-list { list-style: none; padding: 0; max-height: 680px; overflow: auto; }
+.si-activity-list > li, .si-concepts > li { border-bottom: 1px solid #dfe4d5; padding: 18px 4px; overflow-wrap: anywhere; }
+.si-concepts { list-style: none; padding: 0; max-height: 480px; overflow: auto; }
+.si-activity summary { cursor: pointer; font-weight: 600; }
+.study-insights-page { max-width: 1440px; margin: 0 auto; padding: 8px 0 32px; color: #303b2a; }
+.study-insights-page .card { padding: 24px; min-width: 0; margin-bottom: 22px; }
+.study-insights-page h2 { font-size: 21px; margin: 0 0 8px; line-height: 1.5; }
+.study-insights-page h3 { font-size: 18px; margin: 0 0 12px; }
+.study-insights-page p { line-height: 1.8; overflow-wrap: anywhere; }
+.study-insights-page .field { display: flex; flex-direction: column; gap: 8px; margin: 12px 0; font-size: 14px; }
+.study-insights-page input:not([type="checkbox"]), .study-insights-page select { width: 100%; padding: 10px 12px; background: #fffef9; color: inherit; border: 1px solid #cfd6c5; border-radius: 9px; font: inherit; box-sizing: border-box; }
+.study-insights-page input[type="checkbox"], .si-practice-evidence input[type="radio"] { width: 17px; height: 17px; accent-color: #5b7845; flex-shrink: 0; }
+.study-insights-page a, .si-attempt-feedback a { color: #405e30; text-underline-offset: 4px; }
+.study-insights-page :focus-visible, .si-practice-evidence :focus-visible, .si-attempt-feedback :focus-visible { outline: 3px solid #77945d; outline-offset: 3px; }
+.study-insights-page button:disabled, .study-insights-page input:disabled, .study-insights-page select:disabled, .si-practice-evidence fieldset:disabled { opacity: .65; cursor: not-allowed; }
+.si-hero { display: flex; align-items: flex-start; gap: 18px; padding: 26px 30px; margin-bottom: 24px; border: 1px solid #d9e1cb; border-radius: 20px; background: linear-gradient(115deg, #e9f0df, #f8f2e6); }
+.si-hero > svg { flex-shrink: 0; margin-top: 4px; color: #5c7448; }
+.si-hero p { margin: 8px 0; font-size: 14px; }
+.si-summary { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; margin-bottom: 22px; }
+.si-summary-card { min-width: 0; text-align: left; color: #384a2e; background: #f5f7ef; border: 1px solid #d7dfcc; border-radius: 14px; padding: 18px 15px; cursor: pointer; font: inherit; }
+.si-summary-card > span { display: block; font-size: 13px; min-height: 40px; line-height: 1.55; }
+.si-summary-card > strong { display: block; font-size: 30px; font-weight: 650; line-height: 1.4; }
+.si-summary-card > small { display: block; font-size: 12px; line-height: 1.7; margin-top: 6px; color: #626657; }
+.si-summary-card[aria-pressed="true"] { box-shadow: inset 0 0 0 2px #647e50; border-color: #647e50; }
+.si-summary-card.si-blind_spot { background: #fbefe5; border-color: #e3c9ad; color: #794729; }
+.si-section-head { display: flex; align-items: center; justify-content: space-between; gap: 20px; }
+.si-section-head p { color: #626657; margin: 4px 0 12px; font-size: 13px; }
+.si-section-head > .button { flex-shrink: 0; }
+.si-filters { display: grid; grid-template-columns: minmax(160px, 1fr) minmax(180px, 1fr) minmax(200px, 1.5fr); gap: 16px; padding-bottom: 12px; border-bottom: 1px solid #e0e3d7; }
+.si-muted { color: #626657; font-size: 13px; }
+.si-evidence-list { list-style: none; padding: 0; margin: 0; }
+.si-evidence-item { border-bottom: 1px solid #e0e3d7; padding: 22px 4px; }
+.si-evidence-item:last-child { border-bottom: 0; }
+.si-evidence-item.si-blind_spot { border-left: 3px solid #b7804b; padding-left: 16px; }
+.si-item-heading { display: flex; align-items: center; justify-content: space-between; gap: 18px; font-size: 12px; color: #626657; }
+.si-item-heading > span:last-child { overflow-wrap: anywhere; }
+.si-badge { display: inline-block; border: 1px solid #d3ddc5; padding: 4px 10px; border-radius: 20px; background: #eef3e7; color: #405c32; flex-shrink: 0; }
+.si-blind_spot .si-badge { color: #794729; background: #fbefe5; border-color: #e4c8aa; }
+.si-stem { margin: 14px 0; white-space: pre-wrap; font-weight: 600; }
+.si-evidence-facts { display: flex; flex-wrap: wrap; gap: 12px 26px; margin: 12px 0 16px; font-size: 13px; }
+.si-evidence-facts > div { display: flex; gap: 8px; }
+.si-evidence-facts dt { color: #686c60; }
+.si-evidence-facts dd { margin: 0; }
+.si-evidence-item > a { font-size: 13px; }
+.si-state { text-align: center; min-height: 150px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px; }
+.si-state p { margin: 0; }
+.si-planner-layout { display: grid; grid-template-columns: minmax(290px, .85fr) minmax(0, 1.45fr); gap: 26px; align-items: start; margin-top: 12px; }
+.si-exam-form > fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+.si-exam-form > fieldset > legend { font-size: 17px; font-weight: 600; margin-bottom: 5px; }
+.si-bank-fieldset { border: 1px solid #d7dfcd; padding: 14px; border-radius: 10px; margin: 16px 0; min-width: 0; }
+.si-bank-fieldset > legend { font-size: 14px; padding: 0 6px; }
+.si-bank-fieldset > p { font-size: 13px; }
+.si-bank-options { display: flex; flex-direction: column; gap: 12px; max-height: 310px; overflow: auto; padding: 3px; }
+.si-bank-option { display: flex; align-items: flex-start; gap: 10px; cursor: pointer; font-size: 14px; line-height: 1.6; }
+.si-bank-option input { margin-top: 3px; }
+.si-bank-option span { overflow-wrap: anywhere; }
+.si-bank-option small { display: block; color: #686c60; font-size: 12px; }
+.si-form-row { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 12px; }
+.si-preview { min-width: 0; padding-left: 24px; border-left: 1px solid #dfe4d5; }
+.si-preview-empty { min-height: 300px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; color: #61734f; padding: 24px; border: 1px dashed #c6d2b9; border-radius: 14px; background: #f7f8f2; }
+.si-preview-empty h3 { margin-top: 18px; }
+.si-preview-empty p { font-size: 14px; max-width: 400px; }
+.si-schedule > p { margin: 8px 0; font-size: 14px; }
+.si-warning, .si-warnings { padding: 12px 16px; background: #fbf0df; border: 1px solid #e4cfaa; border-radius: 10px; color: #74502b; font-size: 13px; line-height: 1.8; overflow-wrap: anywhere; }
+.si-warning > p { margin: 4px 0; }
+.si-warnings { padding-left: 32px; }
+.si-schedule-days { margin-top: 20px; max-height: 680px; overflow: auto; padding: 3px; }
+.si-schedule-day { margin-bottom: 18px; border: 1px solid #dbe2d0; border-radius: 12px; overflow: hidden; }
+.si-schedule-day h4 { display: flex; justify-content: space-between; gap: 14px; background: #eef3e6; color: #405b32; padding: 12px 14px; margin: 0; font-size: 14px; }
+.si-schedule-day h4 span { font-size: 12px; font-weight: 400; }
+.si-schedule-day ol { padding: 0 14px; margin: 0; list-style: none; }
+.si-schedule-day li { display: flex; align-items: flex-start; gap: 10px; padding: 16px 0; border-top: 1px solid #e4e7dd; font-size: 13px; }
+.si-schedule-day li:first-child { border-top: 0; }
+.si-schedule-day li > div { flex: 1; min-width: 0; }
+.si-schedule-day li strong { overflow-wrap: anywhere; line-height: 1.7; }
+.si-schedule-day li p { margin: 4px 0 0; color: #626657; font-size: 12px; }
+.si-phase { flex-shrink: 0; border-radius: 5px; padding: 3px 6px; background: #eef1e7; color: #4d653e; font-size: 11px; }
+.si-phase-retest { background: #f2ebdd; color: #785c32; }
+.si-task-minutes { flex-shrink: 0; font-size: 12px; color: #626657; }
+.si-confirm { margin-top: 22px; border-top: 1px solid #dce2d1; padding-top: 14px; }
+.si-confirm > p { font-size: 13px; color: #626657; }
+.si-saved { background: #edf4e4; border: 1px solid #cbdcba; border-radius: 12px; padding: 20px; margin-top: 20px; }
+.si-saved p { font-size: 13px; }
+.si-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+.si-practice-evidence { border-top: 1px solid #dce2d1; padding-top: 15px; margin: 18px 0; }
+.si-practice-evidence > p { font-size: 13px; color: #626657; line-height: 1.8; }
+.si-practice-evidence fieldset { border: 1px solid #d6dfc9; border-radius: 10px; margin: 16px 0; padding: 12px 14px; min-width: 0; }
+.si-practice-evidence legend { padding: 0 6px; font-size: 14px; font-weight: 600; }
+.si-choice-row { display: flex; flex-wrap: wrap; gap: 12px 20px; }
+.si-choice-row label { display: flex; align-items: center; gap: 8px; cursor: pointer; font-size: 14px; min-height: 30px; }
+.si-attempt-feedback { margin: 18px 0; padding: 16px 20px; background: #f2f6eb; border: 1px solid #d4dfc5; border-radius: 12px; }
+.si-attempt-feedback h4 { margin: 0 0 10px; }
+.si-attempt-feedback p, .si-attempt-feedback a { font-size: 13px; line-height: 1.8; }
+@media (min-width: 1000px) and (max-width: 1280px) {
+  .study-insights-page .card { padding: 18px; }
+  .si-summary { gap: 8px; }
+  .si-summary-card { padding: 14px 10px; }
+  .si-planner-layout { gap: 18px; grid-template-columns: minmax(270px, .95fr) minmax(0, 1.25fr); }
+  .si-preview { padding-left: 18px; }
+  .si-form-row { grid-template-columns: minmax(0, 1fr); gap: 0; }
+}

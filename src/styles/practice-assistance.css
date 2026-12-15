@@ -1,0 +1,29 @@
+.pa-workspace { padding: 24px; min-width: 0; }
+.pa-workspace > header { display: flex; align-items: flex-start; justify-content: space-between; gap: 24px; }
+.pa-workspace h2 { margin: 8px 0 16px; }
+.pa-status { padding: 12px 16px; background: #eef6f2; border: 1px solid #cadfd4; border-radius: 12px; color: #214e3c; }
+.pa-session-id { display: block; margin: 8px 0 20px; color: #65746c; overflow-wrap: anywhere; }
+.pa-columns { display: grid; grid-template-columns: minmax(300px, 1.15fr) minmax(280px, 1fr); gap: 28px; align-items: start; }
+.pa-columns > * { min-width: 0; }
+.pa-columns main > .markup { margin-bottom: 20px; }
+.pa-workspace fieldset { min-width: 0; border: 1px solid #dce5df; border-radius: 12px; margin: 16px 0; padding: 14px; }
+.pa-workspace fieldset.qb-fields { border: 0; padding: 0; }
+.pa-workspace legend { font-weight: 650; padding: 0 6px; }
+.pa-workspace p { line-height: 1.7; }
+.pa-choice-row { display: flex; flex-wrap: wrap; gap: 10px 16px; }
+.pa-choice-row label, .pa-consent { display: flex; gap: 8px; align-items: flex-start; line-height: 1.7; }
+.pa-choice-row input, .pa-consent input { width: auto; flex: 0 0 auto; margin-top: 6px; }
+.pa-actions { display: flex; flex-wrap: wrap; gap: 10px; margin: 16px 0; }
+.pa-evidence, .pa-assistance { border: 1px solid #dce5df; border-radius: 16px; padding: 18px; margin-bottom: 20px; background: #fbfcfa; overflow-wrap: anywhere; }
+.pa-evidence h4, .pa-assistance h3 { margin: 0 0 12px; }
+.pa-evidence dl { margin: 12px 0; }
+.pa-evidence dl > div { display: grid; grid-template-columns: 100px minmax(0, 1fr); gap: 12px; padding: 7px 0; border-bottom: 1px solid #e7ece8; }
+.pa-evidence dt { color: #626f67; }
+.pa-evidence dd { margin: 0; }
+.pa-evidence details summary { cursor: pointer; }
+.pa-evidence p, .pa-assistance p { font-size: 13px; color: #56665b; }
+.pa-hints { padding-left: 24px; }
+.pa-hints li { padding: 8px 0; }
+.pa-hints p { white-space: pre-wrap; }
+.pa-workspace button:focus-visible, .pa-workspace input:focus-visible, .pa-workspace textarea:focus-visible { outline: 3px solid #81b39a; outline-offset: 3px; }
+.qb-bank-practice-link { display: block; margin: 6px 0 16px; font-size: 13px; }

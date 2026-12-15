@@ -1,0 +1,30 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
+import { createServer } from "vite";
+import react from "@vitejs/plugin-react";
+import React from "react";
+import { renderToStaticMarkup } from "react-dom/server";
+
+test("可恢复电脑练习不带答案、未预选自报，历史曝光与同题回忆说明明确", async t => {
+  const vite = await createServer({ configFile: false, optimizeDeps: { noDiscovery: true, include: [], entries: [] }, plugins: [react()], server: { middlewareMode: true, hmr: false, watch: null }, appType: "custom" });
+  t.after(() => vite.close());
+  const { PracticeWorkspace, PracticeEvidenceSummary, readPracticeEntry, practiceMutation } = await vite.ssrLoadModule("/src/components/practice-assistance.jsx");
+  const render = (component, props) => renderToStaticMarkup(React.createElement(component, props));
+  const question = { id: "q", bank_id: "b", revision: 1, type: "single", stem: "测试题", options: ["选项甲", "选项乙"], answer: "SECRET", explanation: "PRIVATE", sources: [{ snapshot: "HIDDEN" }] };
+  const html = render(PracticeWorkspace, { bankId: "b", questions: [question] });
+  assert.doesNotMatch(html, /SECRET|PRIVATE|HIDDEN|checked=""/);
+  for (const label of ["开始本题", "提交作答", "自报把握", "自报站外帮助", "主动看答案", "申请第 1 级提示", "暂无站内记录不证明独立"]) assert.ok(html.includes(label), label);
+  assert.equal((html.match(/required=""/g) || []).length, 7);
+  const summary = render(PracticeEvidenceSummary, { session: { phase: "same_question_retest", observed_assistance: "answer", answer_previously_exposed: true, same_question_delay_seconds: 86400 } });
+  assert.match(summary, /不是新题独立迁移/); assert.match(summary, /看过答案/);
+  assert.deepEqual(JSON.parse(JSON.stringify(readPracticeEntry("?bank=a%2Fb&question=q&session=s"))), { bankId: "a/b", questionId: "q", sessionId: "s" });
+  const session = { id: "s", session_revision: 1 }, action = practiceMutation(session, "draft", { answer: "A" }, null, () => "stable-id");
+  assert.equal(practiceMutation(session, "draft", { answer: "A" }, action), action);
+  const source = readFileSync(new URL("../src/pages/QuestionBanks.jsx", import.meta.url), "utf8");
+  assert.match(source, /readPracticeEntry\(entrySearch\)/); assert.match(source, /<PracticeWorkspace/); assert.match(source, /直接练习／恢复/);
+  const component = readFileSync(new URL("../src/components/practice-assistance.jsx", import.meta.url), "utf8");
+  assert.match(component, /value.bank_id !== bankId/); assert.match(component, /value.question_id !==/); assert.match(component, /value.revision !==/);
+  assert.match(component, /window.confirm/); assert.match(component, /ai_consent: true/);
+  assert.doesNotMatch(component, /localStorage|sessionStorage/);
+});

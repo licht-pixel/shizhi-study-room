@@ -1,0 +1,16 @@
+node_modules
+dist
+data
+backups
+.env
+.git
+artifacts
+tests
+
+# Private document state, local parser dependencies, models and test evidence
+services/document-worker/.venv/
+services/document-worker/runtime/
+**/__pycache__/
+**/.pytest_cache/
+artifacts/
+.venv/
