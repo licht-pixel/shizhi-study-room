@@ -1,6 +1,27 @@
 # 拾知自习室 · Shizhi Study Room
 
-拾知自习室是一款面向电脑浏览器的自托管学习应用。它把教材原文、视频时间点、知识卡片和练习结果放在一起，帮助学习者回答两个问题：这一步依据哪段材料？哪些题还需要独立再做一次？
+[English](README.en.md) · [下载 Windows 版](https://github.com/licht-pixel/shizhi-study-room/releases/latest) · [14 秒演示](docs/media/study-review.mp4) · [分享试用体验](https://github.com/licht-pixel/shizhi-study-room/issues/new?template=feedback.yml)
+
+[![CI](https://github.com/licht-pixel/shizhi-study-room/actions/workflows/ci.yml/badge.svg)](https://github.com/licht-pixel/shizhi-study-room/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/license-MIT-356454)](LICENSE)
+
+**一道题答对了，是自己想出来的，还是刚看过提示？** 拾知把作答时的把握、用过的帮助和题目版本一起记下来。考前只有 20 分钟时，你能先看哪些题最值得重做，再决定把哪些加入计划。
+
+这是一个面向电脑浏览器的自托管学习应用。界面使用中文，后端采用 Node.js 和 SQLite，前端使用 React。导入示例题、练习和安排复习都不需要 AI 密钥。
+
+[![拾知自习室的学习概览，示例账号今天完成了三项任务中的一项](docs/media/overview.png)](docs/media/study-review.mp4)
+
+## 试一遍：从五道题到考前计划
+
+1. 按下方步骤启动，在「我的题库」点「导入题目文件」，选择 [memory.aiken](examples/memory.aiken)。使用下载的原始文件，保留 `.aiken` 后缀。
+2. 给题库命名，确认「导入方式」是「Aiken 单选题格式（本地规则，无模型费用）」，点「建立新题库」。逐题核对后选择「确认题目与答案，审核通过」。
+3. 点「开始练习」，按实际情况记录把握和帮助。在「学习盲区与复习」中筛选「有把握却答错」，看看自己的判断偏差在哪里。
+4. 选择题库、考试日期和每天的分钟数，点「生成复习预览」。只有点「确认并加入目标与任务」才会写入任务看板。
+
+| 哪些题要回头检查？ | 每天安排多长时间？ |
+| --- | --- |
+| [![按信心和协助情况分类](docs/media/evidence.png)](docs/media/evidence.png) | [![按每日 20 分钟生成排程预览](docs/media/schedule.png)](docs/media/schedule.png) |
+
+[查看确认后的任务看板](docs/media/tasks.png)。上面的截图和短片取自隔离环境中的实际界面，使用示例题和虚构作答。短片由六个操作画面剪辑而成，不是连续录屏，也不代表学生成绩。
 
 ## 从学习材料到复习计划
 
@@ -12,6 +33,12 @@
 实现可从 [教学快照](server/teaching-skill.mjs)、[视频与教材关联](server/video/textbook-links.mjs)、[练习证据](server/practice-evidence.mjs) 和 [复习计划](server/study-insights.mjs) 开始阅读。
 
 ## 本地运行
+
+### Windows x64
+
+从 [Releases](https://github.com/licht-pixel/shizhi-study-room/releases/latest) 下载 Windows ZIP，完整解压到可写目录，按发行说明运行 `start-windows.cmd`。首次启动需联网安装依赖，请先准备好 Node.js 24.19.0 或更高的 24.x 版本和 npm。不要在日常使用后把含 `data/` 的目录转发给别人。
+
+### 从源码启动
 
 使用 Node.js 24.19.0 或更高的 24.x 版本及 npm。在首次检出的源码目录中运行：
 
@@ -33,6 +60,10 @@ python -B services/vinote/test_bridge.py
 ```
 
 第一条检查教学与视频证据约定。第二条使用 Python 3.11 标准库检查字幕和语音的来源选择及本地任务清理，无需下载模型。它们不评价真实模型的教学质量。
+
+## 参与改进
+
+欢迎用中文或英文[报告问题](https://github.com/licht-pixel/shizhi-study-room/issues/new?template=bug.yml)或[分享试用反馈](https://github.com/licht-pixel/shizhi-study-room/issues/new?template=feedback.yml)。最有用的反馈是一个具体例子：你本来打算复习什么，实际先看了哪道题，在哪一步停住了？请用虚构内容替代私人数据。提交改动前请阅读[贡献指南](CONTRIBUTING.md)。
 
 ## 来源与许可
 
